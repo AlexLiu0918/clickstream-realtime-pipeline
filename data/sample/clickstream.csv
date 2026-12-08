@@ -1,0 +1,8 @@
+event_id,session_id,event_type,device,country,amount,event_time
+e1,s1,page_view,mobile,gb,0,2024-06-01T10:00:01Z
+e2,s1,CLICK,Mobile,Gb,0,2024-06-01T10:00:08Z
+e3,s1,add_to_cart,mobile,GB,0,2024-06-01T10:00:20Z
+e4,s1,purchase,mobile,GB,49.99,2024-06-01T10:00:40Z
+e5,s2,purchase,desktop,us,0,2024-06-01T10:00:41Z
+e6,s2,unknown,desktop,us,12,2024-06-01T10:00:42Z
+e4,s1,purchase,mobile,GB,49.99,2024-06-01T10:00:40Z
